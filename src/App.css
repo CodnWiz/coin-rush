@@ -1,0 +1,129 @@
+.coin-rush-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.1s;
+  font-family: 'Arial', sans-serif;
+}
+
+.game-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.game-stats {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.stat {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 15px;
+  border-radius: 10px;
+}
+
+.game-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.start-button, .pause-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.start-button {
+  background: linear-gradient(45deg, #FF6B6B, #FFE66D);
+  color: #333;
+}
+
+.pause-button {
+  background: linear-gradient(45deg, #4ECDC4, #44A08D);
+}
+
+.start-button:hover, .pause-button:hover {
+  transform: scale(1.05);
+}
+
+.game-area {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  cursor: pointer;
+}
+
+.coin {
+  position: absolute;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.1s;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.coin:hover {
+  transform: scale(1.1);
+}
+
+.coin.glow {
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 10px currentColor; }
+  to { box-shadow: 0 0 30px currentColor; }
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  transition: opacity 0.1s;
+}
+
+.game-instructions {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  border: 2px solid #FFD700;
+}
+
+.game-instructions h2 {
+  color: #FFD700;
+  margin-bottom: 20px;
+}
+
+.game-instructions p {
+  margin: 8px 0;
+}
+
+.coin.gold { background: radial-gradient(circle at 30% 30%, #FFD700, #D4AF37); }
+.coin.silver { background: radial-gradient(circle at 30% 30%, #C0C0C0, #A8A8A8); }
+.coin.diamond { background: radial-gradient(circle at 30% 30%, #B9F2FF, #89CFF0); }
+.coin.ruby { background: radial-gradient(circle at 30% 30%, #E0115F, #B80F3A); }
+.coin.cursed { background: radial-gradient(circle at 30% 30%, #8B0000, #660000); }
