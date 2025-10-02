@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/coin-rush/static/css/main.ac89ecb3.css",
+    "main.js": "/coin-rush/static/js/main.e4c052ab.js",
+    "static/js/488.90037058.chunk.js": "/coin-rush/static/js/488.90037058.chunk.js",
+    "index.html": "/coin-rush/index.html",
+    "main.ac89ecb3.css.map": "/coin-rush/static/css/main.ac89ecb3.css.map",
+    "main.e4c052ab.js.map": "/coin-rush/static/js/main.e4c052ab.js.map",
+    "488.90037058.chunk.js.map": "/coin-rush/static/js/488.90037058.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ac89ecb3.css",
+    "static/js/main.e4c052ab.js"
+  ]
+}
